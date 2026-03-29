@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content=" js movie feature app">
+    <title>Movie App</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+
+<body class="bg-dark">
+
+    <header>
+        <nav class="navbar navbar-expand-lg fixed-top bg-dark ">
+            <div class="container">
+                <a href="#" class="navbar-brand fw-bold text-warning">Movie
+                        Box</a>
+                <button class="navbar-toggler navbar-toggler-icon" data-bs-toggle="collapse"
+                    data-bs-target="#navMenu"></button>
+                <div id="navMenu" class="collapse navbar-collapse">
+                    <ul class="navbar-nav ms-auto gap-2">
+                        <li class="nav-item"><button class="btn btn-outline-primary fw-bold" id="showAllBtn">Show
+                                All</button></li>
+                        <li class="nav-item"><button class="btn btn-outline-primary fw-bold"
+                                id="thrillerBtn">Thriller</button></li>
+                        <li class="nav-item"><button class="btn btn-outline-primary fw-bold"
+                                id="actionBtn">Action</button></li>
+                        <li class="nav-item"><button class="btn btn-outline-primary fw-bold " id="trendingBtn">🔥
+                                Trending</button></li>
+                        <li class="nav-item"><button class="btn btn-outline-primary fw-bold"
+                                id="yearBtn">Post-2012</button></li>
+                        <li class="nav-item"><button class="btn btn-outline-warning fw-bold" id="ratingsBtn"><i
+                                    class="bi bi-star-fill text-warning"></i> Highly Rated</button></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <div class="bg">
+        <div class="container py-5 mt-5">
+            <div>
+                <h6 class="display-4 text-light fw-bold text-center">Explore unlimited movies at your fingertips.</h6>
+                <p class="text-light text-center w-75 mx-auto mt-3 fw-bold fs-4">Your personalized movie experience
+                    starts here.</p>
+                <p class="text-light text-center small mb-5">
+                    Ready to watch? Enter a movie name.
+                </p>
+            </div>
+            <div class="row mb-4 justify-content-center mb-5">
+                <div class="input-group col-md-6">
+                    <input type="text" class="form-control custom-input border border-secondary" id="searchInput"placeholder="Movie name">
+                    <button class="btn btn-primary" id="searchBtn">Search</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- ---Movie list display area--- -->
+         <div class="container pb-5 mt-5">
+             <h3 id="movieTitle" class="text-warning text-center mb-4">🎬 Movies</h3>
+        <div class="row g-4 justify-content-center" id="movieContainer">
+           
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

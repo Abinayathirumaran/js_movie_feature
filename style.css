@@ -1,0 +1,58 @@
+
+.logo_text{
+    color:rgb(27, 50, 200);
+}
+.movie-img {
+    transition: transform 0.3s ease;
+}
+
+.card:hover .movie-img {
+    transform: scale(1.05);
+}
+
+.img-wrapper img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+.img-wrapper {
+    width: 100%;
+    height: 550px;
+}
+
+.bg {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.9)), url('https://i.pinimg.com/1200x/3b/88/8a/3b888ae33caddd009ea0262a6dace304.jpg');
+    height: 100vh;
+    background-position: center;
+
+}
+
+.navbar-toggler-icon {
+    background-color: aliceblue;
+}
+.custom-input{
+    background-color: black;
+    border-radius: 12px;
+    color:white;
+}
+
+@media (max-width: 992px) {
+
+    /* When mobile menu is Open the nav background is*/
+    .navbar-collapse.collapsing,
+    .navbar-collapse.show {
+        background: rgba(255, 255, 255, 0.15);
+        backdrop-filter: blur(20px);
+        padding: 1px;
+        border-radius: 10px;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+    }
+}
+
+@media (max-width: 576px) {
+    .img-wrapper {
+        height: 450px;
+        /* smaller on mobile */
+    }
+}
